@@ -2,8 +2,8 @@ Welcome to the Syllavid wiki!
 Steps to launching the platform.
 Master Plan:
 1. Design the site through Prototyper 
-2. Assemble talented squad of friends to tinker away 
-3. Complete minimal viable product (MVP) 
+2. Assemble talented squad of friends to tinker
+3. Complete minimal viable product (MVP) details below
 4. Contact NewSchools Venture Fund, Media Lab, BigChange, Scott Young, Jaylen Brown
 5. Establish feedback loop between users and developers to continuously improve
 
